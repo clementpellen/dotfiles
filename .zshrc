@@ -115,3 +115,7 @@ source $ZSH/oh-my-zsh.sh
 # without `python3 -m pip`
 # nor `pip3`
 alias pip="pip3"
+
+# Because I'm fed up with clear tab
+# which doesn't work
+alias cl=clear
