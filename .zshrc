@@ -119,3 +119,8 @@ alias pip="pip3"
 # Because I'm fed up with clear tab
 # which doesn't work
 alias cl=clear
+
+# lenstra-cluster : clone du repo Lenstra
+export LENSTRA_REPO="/Users/clementpellen/Code/lenstra"
+# lenstra-cluster : complétion Tab
+command -v lenstra-cluster >/dev/null && source <(lenstra-cluster completion zsh)
