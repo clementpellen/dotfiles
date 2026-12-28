@@ -1,0 +1,12 @@
+{
+  "theme": "auto",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "~/.claude/hooks/confirm-many-files.sh" }
+        ]
+      }
+    ]
+  }
+}
